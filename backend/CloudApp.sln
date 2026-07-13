@@ -1,0 +1,10 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+#
+# Scaffold placeholder. Generate the real solution with:
+#   cd backend && dotnet new sln -n CloudApp
+#   dotnet sln CloudApp.sln add src/CloudApp.Domain/CloudApp.Domain.csproj
+#   dotnet sln CloudApp.sln add src/CloudApp.Application/CloudApp.Application.csproj
+#   dotnet sln CloudApp.sln add src/CloudApp.Infrastructure/CloudApp.Infrastructure.csproj
+#   dotnet sln CloudApp.sln add src/CloudApp.DeviceGateway/CloudApp.DeviceGateway.csproj
+#   dotnet sln CloudApp.sln add src/CloudApp.Api/CloudApp.Api.csproj

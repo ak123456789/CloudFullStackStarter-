@@ -1,0 +1,17 @@
+services:
+  api:
+    build: ./backend/src/CloudApp.Api
+    ports: ["5000:8080"]
+    depends_on: [sql, redis]
+    environment:
+      ConnectionStrings__Sql: "Server=sql;Database=CloudApp;User Id=sa;Password=Your_strong_Pass123;TrustServerCertificate=True"
+      ConnectionStrings__Redis: "redis:6379"
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Your_strong_Pass123"
+    ports: ["1433:1433"]
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
